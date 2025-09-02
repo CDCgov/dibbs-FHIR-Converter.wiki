@@ -1,5 +1,3 @@
-# Relevant HL7 Implementation Guides & Specifications
-
 ## Introduction
 HL7 publishes numerous implementation guides that define how to construct the FHIR JSON. It is also these implementation guides that define the profiles that the validator uses as the source of truth.
 
