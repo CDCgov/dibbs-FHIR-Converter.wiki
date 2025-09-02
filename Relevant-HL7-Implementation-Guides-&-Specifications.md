@@ -13,25 +13,25 @@ The first 3 rows, at the time the screenshot was taken, point to the same versio
 
 We typically want to use the current official release. When linking to an IG, such as in documentation, it is probably best to use the permanent link to the applicable version.
 
-## FHIR Specifications
+## FHIR Specifications & Implementation Guides
 ### FHIR R4 Specification
 https://hl7.org/fhir/R4/index.html
 
 US Core uses FHIR R4, which the latest version is 4.0.1. If a profile does not exist in either the eCR or US IGs, we then must look for the appropriate base FHIR resource here.
 
-## Relevant Implementation Guides
+### Relevant Implementation Guides
 
-### Electronic Case Reporting (eCR) - US Realm
+#### Electronic Case Reporting (eCR) - US Realm
 https://hl7.org/fhir/us/ecr/2.1.2/index.html
 
 This is the main IG we should be conforming our FHIR bundles to. It has a profile for the [eICR Document Bundle](https://hl7.org/fhir/us/ecr/2.1.2/StructureDefinition-eicr-document-bundle.html). This is what we are attempting to convert the eICR XML documents into.
 
-### US Core
+#### US Core
 https://hl7.org/fhir/us/core/STU4/index.html
 
 The eCR IG is based on the 4.0.0 version of the US Core IG. Most of the profiles in the eCR IG derive from the equivalent US Core 4.0.0 equivalent. E.g. [US Public Health Patient](https://hl7.org/fhir/us/ecr/2.1.2/StructureDefinition-us-ph-patient.html) is based on [US Core Patient Profile](https://hl7.org/fhir/us/core/STU4/StructureDefinition-us-core-patient.html). If a resource does not have a eCR IG version we probably want to then use its US Core IG version.
 
-### C-CDA on FHIR
+#### C-CDA on FHIR
 https://hl7.org/fhir/us/ccda/2025Jan/
 
 This IG is different to the previous IGs as it does define any profiles. Instead it provides guidance on translating C-CDA (the format eICRs come in) into FHIR. This includes [general mapping guidance](https://build.fhir.org/ig/HL7/ccda-on-fhir/mappingGuidance.html), specific guidance on converting objects such as [C-CDA to FHIR patient](https://build.fhir.org/ig/HL7/ccda-on-fhir/CF-patient.html), and concept mappings such as [C-CDA to FHIR encounter status](https://build.fhir.org/ig/HL7/ccda-on-fhir/ConceptMap-CF-EncounterStatus.html).
