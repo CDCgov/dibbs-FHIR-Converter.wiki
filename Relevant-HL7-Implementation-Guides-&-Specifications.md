@@ -13,7 +13,7 @@ The first 3 rows, at the time the screenshot was taken, point to the same versio
 
 We typically want to use the current official release. When linking to an IG, such as in documentation, it is probably best to use the permanent link to the applicable version.
 
-## FHIR Specifications & Implementation Guides
+## FHIR Specifications
 ### FHIR R4 Specification
 https://hl7.org/fhir/R4/index.html
 
