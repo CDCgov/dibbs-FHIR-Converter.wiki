@@ -13,8 +13,8 @@ The first 3 rows, at the time the screenshot was taken, point to the same versio
 
 We typically want to use the current official release. When linking to an IG, such as in documentation, it is probably best to use the permanent link to the applicable version.
 
-### FHIR Specifications & Implementation Guides
-## FHIR R4 Specification
+## FHIR Specifications & Implementation Guides
+### FHIR R4 Specification
 https://hl7.org/fhir/R4/index.html
 
 US Core uses FHIR R4, which the latest version is 4.0.1. If a profile does not exist in either the eCR or US IGs, we then must look for the appropriate base FHIR resource here.
