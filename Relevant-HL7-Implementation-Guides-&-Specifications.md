@@ -36,6 +36,11 @@ https://hl7.org/fhir/us/ccda/2025Jan/
 
 This IG is different to the previous IGs as it does define any profiles. Instead it provides guidance on translating C-CDA (the format eICRs come in) into FHIR. This includes [general mapping guidance](https://build.fhir.org/ig/HL7/ccda-on-fhir/mappingGuidance.html), specific guidance on converting objects such as [C-CDA to FHIR patient](https://build.fhir.org/ig/HL7/ccda-on-fhir/CF-patient.html), and concept mappings such as [C-CDA to FHIR encounter status](https://build.fhir.org/ig/HL7/ccda-on-fhir/ConceptMap-CF-EncounterStatus.html).
 
+#### FHIRPath
+https://hl7.org/fhirpath/
+
+FHIRPath is a query language for querying FHIR data. We use it in the message-parser and ecr-viewer.
+
 ## CDA Specifications & Implementation Guides
 
 ### Consolidated CDA (C-CDA)
